@@ -4,3 +4,6 @@ Four original v0.5.2 WebP headers embedded as data URLs in refinement.js; no sep
 
 ## v0.5.4
 Embedded JPEG headers replace WebP data URLs. No journal logic changes. Live deployment unverified.
+
+## v0.5.5 — The Art of Restoration
+Approved Roman bathhouse artwork embedded as JPEG in refinement.js, with accessible description and lettered-header styling. Existing four embedded images unchanged. Cache references updated to 055. Journal storage and logic unchanged. Live mobile rendering unverified.
