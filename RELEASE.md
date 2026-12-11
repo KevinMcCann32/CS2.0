@@ -1,0 +1,4 @@
+# v0.5.0 — Performance Atelier development preview
+Preserves v0.4.0 modules, original recipes, program and cs-v1 storage. Adds Foundation layout, Settings, previous-session progression suggestions with explicit prefill, measurement register, seven-day weight average, eight draft shake recipes and separate consumption records. No deployment performed.
+
+Open index.html via a local static server (python -m http.server 8000). Use fictional data only. Export existing journal before any future upgrade. Existing manual totals are not automatically combined with beverage subtotals. Draft shake nutrition requires verification. Pending: private authentication/storage, photos, PDF reports, full progression and readiness engine, program editing, nutrient and inventory integration, extraction tracking, visual demos, full analytics and browser testing. JS syntax checked only.
