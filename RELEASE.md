@@ -1,3 +1,3 @@
-# v0.5.2 — The Art of Becoming
+# v0.5.3 — Artwork Correction
 
-Four local WebP headers. Foundation and Evolution use approved standalone artwork; Culinary and Beverage use cropped panels of approved collage, retaining embedded lettering. Removed recipe-card image injection. Existing journal key and functionality unchanged. Training and Restoration retain previous external header references. No deployment. JavaScript syntax checked; interactive browser testing pending. Existing v0.5.1 limitations remain.
+Four original v0.5.2 WebP headers embedded as data URLs in refinement.js; no separate assets required. Original image bytes preserved. Recipe cards and journal logic unchanged. Updated cache version to 053. Shared cs-v1 storage remains unchanged. Training and Restoration external headers unchanged. Browser testing pending.
