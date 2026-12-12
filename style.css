@@ -7,3 +7,4 @@
 
 /* v0.5.2 local artwork: preserve the entire composition on narrow screens. */
 .editorial-banner.local-header img{height:auto;width:100%;aspect-ratio:auto;object-fit:contain;filter:none}.editorial-banner.local-header{min-height:0}.editorial-banner.local-header:not(.lettered-header) span{background:rgba(0,0,0,.55);padding:5px 8px;border-radius:3px}
+.ledger-tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}.ledger-tabs button[aria-pressed=true]{background:#b4bea3;color:#222420}.ledger-tabs button{flex:1}.card textarea{width:100%;box-sizing:border-box}
