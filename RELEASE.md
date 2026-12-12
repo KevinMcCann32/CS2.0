@@ -1,2 +1,5 @@
+# v0.6.1a — The Chronicle Refinement
+Icon category filters, selected state, filtered counts, category-specific empty states and recording actions, collapsible meal/water/note editors and compact expandable record information. Training, beverage and supplement actions navigate to their existing source pages. Existing records, storage and artwork unchanged. Browser acceptance pending.
+
 # v0.6.1 — The Chronicle
 Adds a filterable timeline derived from existing completed sets, supplements, water and beverage records, plus meal portions and personal observations. New training and supplement records capture logging timestamps. Legacy records without times remain undated. Meal logging is available from Culinary and Ledger. Water, beverage, meal and note corrections/removals retain history and support one-step undo; training and supplements are edited at source. Manual nutrition totals remain independent; meal nutrients and inventory deductions are not automated. Local storage key and artwork unchanged. No cloud sync or authentication. Syntax and archive checks performed; browser acceptance pending.
