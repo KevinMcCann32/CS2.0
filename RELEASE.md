@@ -1,3 +1,2 @@
-# v0.7.0c — The Interface Refinement
-
-Based on v0.7.0b. Compact expandable source links, responsive ingredient grids and controls, selected card highlight, mobile profile scroll. No nutrient or storage changes. Replace index.html, ingredients.js, style.css, RELEASE.md.
+# v0.7.0d — The Nutritional Register
+Primary source: supplied USDA SR Legacy April 2018 CSV. {'estimated': 68, 'verified': 36, 'unresolved': 13}. Assumed matches remain estimated. No automatic merging. Missing values omitted. Household measures only unqualified source matches, plus raw cubed sweet potato. Juicing yields not modeled. Replace index.html, ingredients.js, RELEASE.md; audit JSON optional. Back up first. Browser acceptance pending.
