@@ -1,2 +1,3 @@
-# v0.7.0b — The Nutritional Foundation (partial verification)
-Back up before installation. Replace index.html, ingredients.js and RELEASE.md. Six generic profiles updated from USDA-derived secondary transcriptions; retained as estimated pending primary-source and recipe identity verification. Two previous source-checked profiles retained. Twenty-one ingredient descriptions flagged for review. No IDs merged or deleted. Untouched prior seed profiles only are updated; user edits retained. Missing fields remain unknown. No new household conversions inferred. Comprehensive verification remains incomplete. No deployment.
+# v0.7.0c — The Interface Refinement
+
+Based on v0.7.0b. Compact expandable source links, responsive ingredient grids and controls, selected card highlight, mobile profile scroll. No nutrient or storage changes. Replace index.html, ingredients.js, style.css, RELEASE.md.
