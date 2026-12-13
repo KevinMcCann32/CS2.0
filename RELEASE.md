@@ -1,8 +1,6 @@
-# v0.8.4 — Beverage Rotation & Provisioning
-Baseline: accepted v0.8.3. Additional stable-ID beverage slots supplement legacy Juice and Shake. All four chapters, weekly inheritance, daily overrides, shared grocery and nutrient forecasts, fresh preparation checklists, known estimated weekly beverage ingredient cost, rotation copy and before/after snapshots. Planned consumption optionally uses an applied measured yield for matching recipe version and planned multiplier. Existing records retained. No external deployment.
+# v0.8.5 — The Beverage Review
+Baseline: accepted v0.8.4. Read-only review accessible from Beverage Collection; 1/7/30/90-day periods ending selected date (capped at today), known nutrient totals and recorded-day averages, fluid and caffeine coverage, daily energy/protein versus dietary targets, formulation frequency, current-plan linked slot comparison, matching-version ingredient cost and paired cost efficiency, reusable extraction measurement history, plain-text export. No storage migration or deployment.
+Changed: index.html, beverage-ui.js, RELEASE.md; added beverage-review.js.
+Limitations: current plan comparison is not historical adherence; no actual purchase costing, dedicated charts or PDF; missing nutrients remain unknown, legacy macro estimates retained, extraction history covers reusable profiles only. All prior outstanding requirements remain active, including non-citrus extraction, protein labels, conversions, added sugar, caffeine coverage, duplicate detection, batch depletion, hydration preferences, supplements, historical integrity and private infrastructure. Browser/mobile regression pending.
 
-Changed: index.html, provisioner.js, weekly.js, style.css, RELEASE.md; added rotation.js.
-
-Validation: all JS syntax checks; seven targeted Node assertions for slot expansion, legacy entries, weekend override, exclusion, seven-day expansion, slot independence and measured yield lookup. Browser/mobile/persistence and full regression pending.
-
-Limitations: exact name/unit grocery matching, partial cost estimates, no actual purchase allocation, no cumulative batch depletion or cross-entry duplicate detection, manual fallback uses planned fraction. Existing nutritional gaps (non-citrus extraction, protein labels, household conversions, added sugars, caffeine coverage, complete audit), hydration preferences, sweat analysis, supplement integration, historical integrity, private infrastructure and all previous outstanding requirements remain active. No prepared meal inventory reintroduced.
+Validation: all JS syntax checks and ten synthetic aggregation assertions passed after correcting mutable daily fluid counters. ZIP integrity checked.
