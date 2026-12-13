@@ -36,3 +36,4 @@
 .wt-nutrients small{display:block;white-space:normal;overflow-wrap:anywhere;font-size:.72rem;letter-spacing:0;margin-top:4px}
 .pv,.wt-panel,.pv details,.wt-panel details{min-width:0;max-width:100%;box-sizing:border-box}
 @media(max-width:480px){.wt-nutrients{font-size:.78rem}.wt-nutrients th,.wt-nutrients td{padding:8px 3px}.wt-nutrients small{font-size:.7rem}}
+.cr-panel,.cr-panel .card{min-width:0;max-width:100%;overflow-wrap:anywhere}.cr-day{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid #41473b;font-size:.85rem}.cr-panel .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
