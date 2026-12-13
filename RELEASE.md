@@ -1,3 +1,3 @@
-# v0.8.0 — The Beverage Architect
-Baseline v0.7.6a. Modification 06 operationally closed; all eight outstanding groups retained. Preparation Atelier discontinued.
-Four editorial chapters; original 19 beverages preserved (including eight added shakes). Editable and duplicable formulations, custom recipes, ingredient register selection, reference servings and version history. Existing recipe-unit quantities retained; new lines in grams. Edited recipes invalidate legacy macro estimates; unchanged recipes retain estimates. Weekly plan revisions captured before/after edits. Existing consumption numeric values unchanged; historical display names may follow current recipe. Reference serving count is metadata; existing logging fractions refer to full recipe. Extraction, comprehensive nutrient calculation, historical consumption snapshots, and unified serving conversion remain subsequent milestones. No external deployment. Static syntax and archive checks only.
+# v0.8.0a — The Provenance Refinement
+
+Adds missing shake seed profiles non-destructively, imports 11 generic USDA profiles and maps seven aliases. Existing custom or edited records are preserved. Protein powders, sea salt, hibiscus and creatine remain unresolved. No finished beverage nutrition or volume-to-mass conversions are inferred.
