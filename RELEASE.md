@@ -1,3 +1,2 @@
-# v0.8.0a — The Provenance Refinement
-
-Adds missing shake seed profiles non-destructively, imports 11 generic USDA profiles and maps seven aliases. Existing custom or edited records are preserved. Protein powders, sea salt, hibiscus and creatine remain unresolved. No finished beverage nutrition or volume-to-mass conversions are inferred.
+# v0.8.1 — The Extraction Register
+Based on accepted v0.8.0a. Adds optional reusable mass and volume measurements keyed by recipe version, ingredients and batch multiplier. Saves append-only measurement history; explicit apply copies yield and portions to selected day's preparation record, not consumption. Volume is stored in US fl oz; mL conversion uses 29.5735295625. Mass yield only for juice and valid input/output masses. No nutrient retention coefficients or automatic consumption changes. Old daily measurements preserved. No deployment. Browser acceptance pending.

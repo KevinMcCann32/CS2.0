@@ -41,3 +41,4 @@
 .ba-panel,.ba-line{min-width:0;max-width:100%;overflow-wrap:anywhere}.ba-line{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) auto;gap:8px;align-items:end;margin:8px 0}.ba-panel input,.ba-panel select,.ba-panel textarea{width:100%;min-width:0;box-sizing:border-box}@media(max-width:600px){.ba-line{grid-template-columns:minmax(0,1fr);}}
 
 .ba-provenance{border-top:1px solid var(--line,#41473b);padding:12px 0;min-width:0;overflow-wrap:anywhere}.ba-provenance p{margin:4px 0}.ba-provenance details{max-width:100%;overflow-wrap:anywhere}
+.ex-panel,.ex-panel form,.ex-panel details{min-width:0;max-width:100%;overflow-wrap:anywhere}.ex-panel input,.ex-panel select{box-sizing:border-box;width:100%;min-width:0}.ex-panel form{display:grid;gap:10px}
