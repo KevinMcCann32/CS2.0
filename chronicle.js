@@ -4,7 +4,7 @@ function chronicleKey(){return String(Date.now())+'-'+(globalThis.crypto?.random
 function chronicleStamp(k){const n=Number(String(k).split('-')[0]);return Number.isFinite(n)&&n>0?n:null}
 function chronicleRows(d){const rows=[];const add=(kind,key,title,detail,at,editable=false)=>rows.push({kind,key,title,detail,at:at||null,editable});
 for(const [k,v] of Object.entries(d.ledgerWater||{}))add('water',k,'Water',`${v} fl oz`,chronicleStamp(k),true);
-for(const [k,v] of Object.entries(d.atelierDrinks||{}))add('beverage',k,BEVERAGES.find(r=>r.id===v.id)?.name||v.id,`${v.fraction} serving · ${v.fluid} fl oz`,chronicleStamp(k),true);
+for(const [k,v] of Object.entries(d.atelierDrinks||{}))add('beverage',k,baRecipes().find(r=>r.id===v.id)?.name||v.id,`${v.fraction} serving · ${v.fluid} fl oz`,chronicleStamp(k),true);
 for(const [k,v] of Object.entries(d.chronicleMeals||{}))add('meal',k,v.name,`${v.portions} portion(s)`,v.at,true);
 for(const [k,v] of Object.entries(d.chronicleNotes||{}))add('note',k,'Personal observation',v.text,v.at,true);
 for(const [i,n] of ['Creatine monohydrate','Vitamin D3','Omega-3'].entries())if(d['ritual'+i])add('supplement','ritual'+i,n,d['dose'+i]||'Dose not recorded',d.chronicleTimes?.['ritual'+i]);
