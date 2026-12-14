@@ -29,3 +29,6 @@ Built from accepted v0.9.0d1. Dynamic daily completion, ledger, Foundation and c
 
 ## v0.9.2b — Unified Nutritional Intelligence (incremental refinement)
 User accepted all 18 v0.9.2a checks. Adds expandable source breakdown for all 31 nutrients in existing nutritional intelligence views, separate adjustment subtotals, and beverage/supplement extended compound subtotals using stored snapshots. Manual macros remain authoritative. Existing explicit duplicate exclusion retained; automatic linking, food extended compounds, new beverage compound capture, source-specific longitudinal charts and safety verification remain outstanding. No migration or deployment. 35 scripts combined syntax checked; seven isolated source assertions passed. Browser acceptance pending. All prior scientific audit files retained.
+
+# v0.9.2c — Safety Register (limited preview)
+Four NIH ODS sourced US adult 19–50 ULs: D, zinc, iron, magnesium. Known subtotal screening only, magnesium supplement-only subtotal excludes food; medications and beverage supplements not fully captured. No safety clearance or interaction assessment. Other thresholds remain outstanding. No storage migration. 36 scripts combined syntax and five isolated assertions passed. No browser testing or deployment. All prior backlog retained.
