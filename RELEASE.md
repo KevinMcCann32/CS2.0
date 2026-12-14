@@ -6,3 +6,6 @@ Adds program-specific, prescription-specific tested-load approvals with append-o
 
 ## v0.10.1c2 — Program Activation preview
 Additive programActivations register. Explicit review and confirmation, date validation (today/future), append-only version snapshots, deterministic latest approval for same effective date, approved planning phase allocation and compatible calibration provenance. Existing drafts and legacy Arena remain unchanged. Unknown loads remain unassigned. Default legacy RIR 3/rest 120 seconds where absent. Activation history summaries only; no cancellation, automatic phase advancement, or execution bridge. Existing dependency scan protects referenced drafts. Combined syntax checked; browser validation pending. All approved requirements and outstanding scientific work retained.
+
+## C3 Arena Bridge preview
+Versioned date resolution, independent session snapshots, namespaced sets, prescribed load and warm-up display, actual warm-up logging, rest timer, extra/skipped sets, notes, completion snapshot and daily chronicle projection. Legacy PROGRAM unchanged. One session per date. Versioned substitutions, previous comparable performance, cross-module schedule/analytics, legacy correction UI on activated dates, single expanded exercise behavior and full regression remain outstanding. No browser validation. Do not treat as consolidated acceptance.
